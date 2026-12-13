@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS db_kampus;
+USE db_kampus;
+
+CREATE TABLE IF NOT EXISTS mahasiswa (
+    nim   VARCHAR(20)  PRIMARY KEY,
+    nama  VARCHAR(100) NOT NULL,
+    prodi VARCHAR(50)  NOT NULL
+);
